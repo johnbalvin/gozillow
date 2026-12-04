@@ -1,6 +1,6 @@
 module github.com/johnbalvin/gozillow
 
-go 1.27.1
+go 1.27.4
 
 require (
 	github.com/Noooste/azuretls-client v1.13.2
