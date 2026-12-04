@@ -98,7 +98,7 @@ func GetAutocomplete1(query string, proxyURL *url.URL) ([]Result, error) {
 	req.Header.Add("Content-Type", "application/json")
 	req.Header.Add("Cache-Control", "no-cache")
 	req.Header.Add("Pragma", "no-cache")
-	req.Header.Add("Sec-Ch-Ua", `"Not_A Brand";v="8", "Chromium";v="120", "Google Chrome";v="120"`)
+	req.Header.Add("Sec-Ch-Ua", `"Chromium";v="152", "Google Chrome";v="152", "Not?A_Brand";v="99"`)
 	req.Header.Add("Sec-Ch-Ua-Mobile", "?0")
 	req.Header.Add("Sec-Ch-Ua-Platform", `"Windows"`)
 	req.Header.Add("Sec-Fetch-Dest", "document")
@@ -107,7 +107,7 @@ func GetAutocomplete1(query string, proxyURL *url.URL) ([]Result, error) {
 	req.Header.Add("Sec-Fetch-User", "?1")
 	req.Header.Add("x-caller-id", "hops-homepage")
 	req.Header.Add("Upgrade-Insecure-Requests", "1")
-	req.Header.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
+	req.Header.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36")
 	transport := &http.Transport{
 		MaxIdleConnsPerHost: 30,
 		DisableKeepAlives:   true,
@@ -153,7 +153,7 @@ func GetAutocomplete2(regionID int, proxyURL *url.URL) (MapBoundsPage, error) {
 	req.Header.Add("Content-Type", "application/json")
 	req.Header.Add("Cache-Control", "no-cache")
 	req.Header.Add("Pragma", "no-cache")
-	req.Header.Add("Sec-Ch-Ua", `"Not_A Brand";v="8", "Chromium";v="120", "Google Chrome";v="120"`)
+	req.Header.Add("Sec-Ch-Ua", `"Chromium";v="152", "Google Chrome";v="152", "Not?A_Brand";v="99"`)
 	req.Header.Add("Sec-Ch-Ua-Mobile", "?0")
 	req.Header.Add("Sec-Ch-Ua-Platform", `"Windows"`)
 	req.Header.Add("Sec-Fetch-Dest", "document")
@@ -162,7 +162,7 @@ func GetAutocomplete2(regionID int, proxyURL *url.URL) (MapBoundsPage, error) {
 	req.Header.Add("Sec-Fetch-User", "?1")
 	req.Header.Add("x-caller-id", "hops-homepage")
 	req.Header.Add("Upgrade-Insecure-Requests", "1")
-	req.Header.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
+	req.Header.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36")
 	transport := &http.Transport{
 		MaxIdleConnsPerHost: 30,
 		DisableKeepAlives:   true,

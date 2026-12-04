@@ -13,8 +13,6 @@ func test() {
 		log.Println(err)
 		return
 	}
-	return
-	//
 	filter := Filter{
 		Beds:      MinMax{0, 0},
 		Bathrooms: MinMax{0, 0},

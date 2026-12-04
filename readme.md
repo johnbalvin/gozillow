@@ -276,6 +276,17 @@ In scenarios where Zillow might have scraping restrictions, you can utilize a pr
     }
 ```
 
+## Current Zillow compatibility
+
+- Property and search requests use a Chrome TLS/HTTP2 fingerprint through
+  `azuretls-client`; changing only the `User-Agent` header is not sufficient.
+- When the embedded property payload omits `priceHistory`, the client retries
+  Zillow's property GraphQL query using the same session and zpid.
+- HTTP 403/429 and PerimeterX challenge pages return `ErrZillowBlocked`.
+- For repeated or automated use, configure a residential proxy. Datacenter IPs
+  are commonly challenged, and cookies/proxies should never be hardcoded.
+- The module targets Go **1.27.1**.
+
 ### Limitations
 Currently, the library retrieves data by scraping Zillow's website. This approach might be fragile and susceptible to changes in Zillow's HTML structure.
 

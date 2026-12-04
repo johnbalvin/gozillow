@@ -232,7 +232,7 @@ type ResoFacts struct {
 	OnMarketDate                      int64           `json:"onMarketDate"`
 	OpenParkingCapacity               *int            `json:"openParkingCapacity"`
 	OtherEquipment                    []string        `json:"otherEquipment"`
-	OtherFacts                        []string        `json:"otherFacts"`
+	OtherFacts                        []any           `json:"otherFacts"`
 	OtherParking                      string          `json:"otherParking"`
 	OwnershipType                     string          `json:"ownershipType"`
 	ParkingCapacity                   int             `json:"parkingCapacity"`
